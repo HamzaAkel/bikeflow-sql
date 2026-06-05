@@ -1,0 +1,5 @@
+*.db*
+*.zip
+hourly.csv
+__pycache__/
+.venv/
